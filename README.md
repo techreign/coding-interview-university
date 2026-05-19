@@ -1,3 +1,10 @@
+> **Studying for software engineering interviews? See what companies are actually asking.**
+> [LeakCode](https://leakcode.dev) is a free database of 60,000+ real interview questions from 2,000+ companies, aggregated from [1Point3Acres](https://leakcode.dev/blog/1point3acres-explained), LeetCode Discuss, Blind, and 4 other sources. Search by company, role, or topic at [leakcode.dev](https://leakcode.dev).
+>
+> Popular targets: [Amazon](https://leakcode.dev/company/amazon) · [Google](https://leakcode.dev/company/google) · [Meta](https://leakcode.dev/company/meta) · [Microsoft](https://leakcode.dev/company/microsoft) · [Netflix](https://leakcode.dev/company/netflix) · [DoorDash](https://leakcode.dev/company/doordash)
+
+---
+
 # Coding Interview University
 
 > I originally created this as a short to-do list of study topics for becoming a software engineer,
